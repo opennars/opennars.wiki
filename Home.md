@@ -1,6 +1,8 @@
 OpenNARS is the open source implementation of [NARS](https://cis.temple.edu/~pwang/NARS-Intro.html).
 The reasoner "core" of OpenNARS is under [the MIT license](https://opensource.org/licenses/MIT).
 
+This is true for both implementations, OpenNARS for Research (ONR, https://github.com/opennars/opennars) and for OpenNARS for Applications (https://github.com/opennars/OpenNARS-for-Applications)
+
 This project attempts to uniformly explain and reproduce many cognitive facilities, including reasoning, learning, planning, etc, so as to provide a _unified theory, model, and system_ for AI as a whole. The ultimate goal of this research is to build thinking machines.
 
 What makes NARS different from conventional computer systems is its ability to _learn_ from its experience and to work with _insufficient knowledge and resources_.
