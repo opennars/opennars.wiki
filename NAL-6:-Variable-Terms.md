@@ -474,7 +474,7 @@
 `//I guess every key can open Lock-1.`
 <br/>
 <br/>
-`//outputMustContain('<< --> key> ==> < --> (/,open,_,{lock1})>>. %1.00;0.45%')`
+`//outputMustContain('<<$1 --> key> ==> <$1 --> (/,open,_,{lock1})>>. %1.00;0.45%')`
 <br/>
 <br/>
 `//Some key can open Lock-1.`
@@ -505,13 +505,13 @@
 `//There is a lock that can be opened by every key.`
 <br/>
 <br/>
-`//outputMustContain('(&&,<#1 --> lock>,<< --> key> ==> <#1 --> (/,open,,_)>>). %1.00;0.81%')`
+`//outputMustContain('(&&,<#1 --> lock>,<<$2 --> key> ==> <#1 --> (/,open,$2,_)>>). %1.00;0.81%')`
 <br/>
 <br/>
 `//I guess every lock can be opened by every key.`
 <br/>
 <br/>
-`//outputMustContain('<(&&,< $1--> key>,< $1--> lock>) ==> <$1 --> (/,open,,_)>>. %1.00;0.45%')`
+`//outputMustContain('<(&&,<$2 --> key>,<$1 --> lock>) ==> <$1 --> (/,open,$2,_)>>. %1.00;0.45%')`
 
 ----------------------------- **Multiple variables introduction** -------------------------
 
@@ -539,7 +539,7 @@
 ``//I guess every lock can be opened by some key.``
 <br/>
 <br/>
-``//outputMustContain('<< --> lock> ==> (&&,<#2 --> key>,< --> (/,open,#2,_)>)>. %1.00;0.45%')``
+``//outputMustContain('<<$1 --> lock> ==> (&&,<#2 --> key>,<$1 --> (/,open,#2,_)>)>. %1.00;0.45%')``
 
 -------------------------------------- **Recursion** -------------------------------------
 
