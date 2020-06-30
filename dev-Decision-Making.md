@@ -26,7 +26,7 @@ One example of a derivation is as follows:
 Note here that the goals are in this case not eternal. A reason for this is that the situation is fluid and changes from one moment in time to the next. It is the task of the executive to decide the *best* goal to get executed in each moment.
 
 # Selecting best action by arg max exp
-Now we have to select the best option by searching in the filtered predictive implications for the item with the highest expectaction value.
+Now we have to select the best option by searching in the filtered predictive implications for the item with the highest expectation value.
 # check if exp is above decision threshold 
 Now we need to decide if we want to execute the operation. We can only do this if the computed expectation is above the decision threshold.
 > if maxExp > decisionThreshold {<br/>
