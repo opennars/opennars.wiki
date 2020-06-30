@@ -73,3 +73,5 @@ The pages are roughly divided into two groups, the first group provides differen
     * [System Parameters and Configuration File](https://github.com/opennars/opennars/wiki/System-Parameters-and-Configuration-File)
 
 And to study the code, see [Code Map](https://github.com/opennars/opennars/wiki/Code-Map)
+
+Implementation details: For the development of existing and future NAR-Systems see [here](https://github.com/opennars/opennars/wiki/dev)
