@@ -1,4 +1,4 @@
-This article gives some implementation details on how to implement a basic decision-making functionality. It does *not* refer to the OpenNARS codebase in any direct way, but the mechanisms are very similar or equal.
+This article gives some implementation details on how to implement a basic decision-making functionality. It does *not* refer to the OpenNARS codebase in any direct way, but the mechanisms are very similar or equal. See [here](https://github.com/opennars/opennars/wiki/Procedural-Inference) for the theory about decision making.
 
 It is assumed that the reader knows what decision making is about and how decisions are made. It is assumed that the reader knows what sequences, predictive implications, derivations, etc. are.
 
@@ -6,6 +6,7 @@ Some things are left out for the sake of simplicity, such as:
 * projection
 * anticipation
 * planning
+* attention mechanism and interaction with the goal system
 
 # Cycle
 These steps are done in each cycle of the procedural reasoner.
