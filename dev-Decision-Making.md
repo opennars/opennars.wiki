@@ -22,6 +22,7 @@ One example of a derivation is as follows:
 ><(b &/ ^x) =/> a>.    <- judgment<br/>
 >|-<br/>
 >(b &/ ^x)! :|:<br/>
+
 Note here that the goals are in this case not eternal. A reason for this is that the situation is fluid and changes from one moment in time to the next. It is the task of the executive to decide the *best* goal to get executed in each moment.
 
 # Selecting best action by arg max exp
