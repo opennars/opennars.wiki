@@ -4,3 +4,6 @@ The articles do **not** describe implementation details of OpenNARS for research
 [Decision-Making](dev-Decision-Making)<br />
 [Goal-System](dev-Goal-System)<br />
 [Stamps](dev-Stamp)<br />
+Attention-System<br />
+Perception<br />
+Deriver<br />
