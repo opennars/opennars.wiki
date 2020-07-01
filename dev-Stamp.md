@@ -1,4 +1,4 @@
-Stamps can be Implemented with a "abstract data type"(ADT) which has the following two methods:<br />
+Stamps can be Implemented with a "(abstract data type)[https://en.wikipedia.org/wiki/Abstract_data_type]"(ADT) which has the following two methods:<br />
 Note that the length of a stamp must be truncated to a maximal size, because the system has to work under AIKR.<br />
 Note also that one field of the ADT is the content of the stamp, it is typically stored as a array.<br />
 <br />
