@@ -1,8 +1,10 @@
 Stamps can be Implemented with a "abstract data type"(ADT) which has the following two methods:<br />
 Note that the length of a stamp must be truncated to a maximal size, because the system has to work under AIKR.<br />
 Note also that one field of the ADT is the content of the stamp, it is typically stored as a array.<br />
+<br />
 **create(content) -> Stamp** // creates a new stamp based on a initial stamp content<br />
 Returns the truncated content as a new Stamp<br />
+<br />
 **merge(a, b) -> Stamp** // merges two stamps into a new one<br />
 It has to interleave the content of a and b by "zipping" a and b together. Zipping here refers to the [zip](https://stackoverflow.com/questions/1115563/what-is-zip-functional-programming) function in functional languages, the result of this zip has to be flattened from an array of tuples to an array of items.<br />
 The result of the zip has to be truncated, because the system has to work under AIKR.<br />
@@ -18,7 +20,7 @@ a1 a2 a3<br />
 b1 b2 b3 b4 b5 b6 b7<br />
 results in the array for the stamp:<br />
 a1 b1 a2 b2 a3 b3 b4 b5 b6 b7<br />
-
+<br />
 **checkOverlap(a, b) -> bool** // checks if two stamps overlap<br />
 An implementation has to check if items in a appear in b or vice versa.<br />
 
