@@ -71,4 +71,4 @@
 
 * **Are there some stress tests for NARS?**
 
-  Not at the moment
+  Yes, see source code of ONR.
