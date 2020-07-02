@@ -14,7 +14,7 @@ ordered by popularity, completeness of implementation, availability of executabl
 | [NaExp19-2](https://github.com/PtrMan/NaExp19-2) | Robert | Yes | R | Abandoned
 | [Applied NARS](https://www.applied-nars.com/software/download) | Pavol Durisek | No | A? |Abandoned
 | [DNARS](https://www.tandfonline.com/doi/pdf/10.1080/17517575.2018.1482567?casa_token=uGe3ge-dubEAAAAA:YpUOgxgDdB3lgaiqGCrfVuxiVgRuMsWRKyOwbAUkmkbrAB7BToGbnv1DV89S9xQ_-a7nho_ldRIA) |  | No | R? |
-| [JuNARS](https://github.com/AIxer/Junars) | "[AIxer" | (Yes) | R(?) | active?
+| [JuNARS](https://github.com/AIxer/Junars) | "AIxer" | (Yes) | R(?) | active?
 | [NARS 4.1](https://www.aaai.org/Papers/AAAI/2000/AAAI00-204.pdf) | Pei Wang | No | R | Abandoned
 
 
