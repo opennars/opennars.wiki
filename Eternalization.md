@@ -9,4 +9,4 @@ Eternalization is realized as a form of induction \[YT1\]. This implies that the
 [YT1](https://youtu.be/-vZffKgILiI?t=289)
 
 # References
-\[ONR15\][The OpenNARS implementation of the Non-Axiomatic Reasoning System](https://cis.temple.edu/~pwang/Publication/OpenNARS.pdf)
+\[ONR15\] [The OpenNARS implementation of the Non-Axiomatic Reasoning System](https://cis.temple.edu/~pwang/Publication/OpenNARS.pdf)
