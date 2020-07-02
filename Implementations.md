@@ -1,0 +1,22 @@
+This page is intended to be a complete as possible collection of known NARS implementations and implementations which use some form of NAL.
+
+# NARS implementations
+ordered by popularity, completeness of implementation, availability of executable/source code, age.
+
+| Name | Author | Opensource? | Research/Application  | Development Status |
+|--|--|--|--|--|
+| [OpenNARS for Application](https://github.com/opennars/OpenNARS-for-Applications) | Patrick | Yes | A | Active 
+| [OpenNARS for Research](https://github.com/opennars/opennars) | Pei Wang / NARS team | Yes | R | Active
+| [ALANN2018](https://github.com/opennars/ALANN2018) | Tony | Yes | R | Inactive
+| [ALANN2015](https://github.com/opennars/ALANN2015) | Tony | Yes | R | Abandoned
+| [Narjure](https://github.com/opennars/Narjure) | Patrick & Tony | Yes | R | Abandoned
+| [19NAR2](https://github.com/PtrMan/19NAR2) | Robert | Yes | \(R\) | Abandoned
+| [NaExp19-2](https://github.com/PtrMan/NaExp19-2) | Robert | Yes | R | Abandoned
+| [Applied NARS](https://www.applied-nars.com/software/download) | Pavol Durisek | No | A? |Abandoned
+| [DNARS](https://www.tandfonline.com/doi/pdf/10.1080/17517575.2018.1482567?casa_token=uGe3ge-dubEAAAAA:YpUOgxgDdB3lgaiqGCrfVuxiVgRuMsWRKyOwbAUkmkbrAB7BToGbnv1DV89S9xQ_-a7nho_ldRIA) |  | No | R? |
+| [JuNARS](https://github.com/AIxer/Junars) | "[AIxer" | (Yes) | R(?) | active?
+| [NARS 4.1](https://www.aaai.org/Papers/AAAI/2000/AAAI00-204.pdf) | Pei Wang | No | R | Abandoned
+
+
+
+# Programs which use NAL for inference
