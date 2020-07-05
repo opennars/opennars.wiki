@@ -1,3 +1,5 @@
+[specification NAL-5](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=45)
+
 ------------------------- **Compound composition, two premises** -------------------------------------
 
 `//If robin can fly then robin is a type of bird.`
