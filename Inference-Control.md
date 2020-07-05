@@ -13,13 +13,4 @@ OpenNARS is based on the theory that intelligence is relative rationality, and a
 Roughly speaking, the function of the control mechanism in OpenNARS is to dynamically allocate the system's limited resources to the activities demanding them. The objective is to optimize the expected overall efficiency, estimated according to the system's beliefs summarizing the past experience. Under the assumption of insufficient resources, the system will not be able to satisfy all the resource demands, and under the assumption of insufficient knowledge, there is no guarantee that the selections the system makes are really optimal when judged according to the system's future experience.
 
 ## Formal models of resource allocation
-
-The control problem can be abstractly specified as an optimization problem: given finite processing time and storage space, find the best allocation plan to satisfy the demands as much as possible.
-
-There are many formal models for such problems, but none of them can be used here, because their assumptions cannot be satisfied in NARS, even approximately. For instance, here it cannot be assumed that the problems occur according to a probability distribution (even an unknown one), nor that the problems will appear at specific times. Therefore, new models need to be developed for this problem.
-
-A major job of the control mechanism is to select the most proper task (judgment, goal, or question) to carry out at every moment. Given that NAL usually does not produce "final solution" to tasks, the more beliefs are used on a task, the better the solution will be. Since new tasks may come to the system at any moment, it is usually impossible to decide an algorithm, with a resource budget, before the processing starts and remains fixed.
-
-Given this situation, the objective of NARS is not to process all of its tasks perfectly, not even to process them to a "satisfying level", but to achieve high overall efficiency in resource usage. This is achieved by distributing the resources according to priority values summarizing the various factors involved in resource allocation, and to adjust the priority values at run time to reflect the changes in the environment and within the system.
-
-Similar to the design of truth-value functions, in the control part of OpenNARS almost all related quantities are represented as [extended Boolean values](https://github.com/opennars/opennars/wiki/Extended-Boolean-Functions-in-OpenNARS). A control function is designed by first considering the factors that should be involved in that case, then analyzing their relationship and representing it using the basic EB functions.
+See [here](https://github.com/opennars/opennars/wiki/Inference-Control-and-Memory-Structure#formal-model-of-resource-allocation)
