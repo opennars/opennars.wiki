@@ -1,1 +1,1 @@
-[Home](https://github.com/opennars/opennars/wiki) | [Download](https://github.com/opennars/opennars/releases)
+[Home](https://github.com/opennars/opennars/wiki) | [Download](https://github.com/opennars/opennars/releases) | [NAL](Non-Axiomatic-Logic-(NAL),-the-logic-behind-OpenNARS)
