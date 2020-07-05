@@ -2,13 +2,13 @@ While [truth](https://github.com/opennars/opennars/wiki/Truth-Value:-Definition-
 
 ## Budget Value Semantics
 
-In OpenNARS many data items are participating in resource competition, and the **Budget Value** of each item indicates the relative amount of resources assigned to it at the moment, within a container **[bag](https://github.com/opennars/opennars/wiki/System-Memory-(bag,-overall-structure))**. The type of an item may be a [concept](https://github.com/opennars/opennars/wiki/Concept-Object:-Content-and-Attributes), a [task-link](https://github.com/opennars/opennars/wiki/Types-of-Links:-task-and-term-links), a [term-link](https://github.com/opennars/opennars/wiki/Types-of-Links:-task-and-term-links), or something else.
+In OpenNARS many data items are participating in resource competition, and the **Budget Value** of each item indicates the relative amount of resources assigned to it at the moment, within a container **[bag](https://github.com/opennars/opennars/wiki/Memory-Overview#bag-data-structure)**. The type of an item may be a [concept](https://github.com/opennars/opennars/wiki/Concept-Object:-Content-and-Attributes), a [task-link](https://github.com/opennars/opennars/wiki/Types-of-Links:-task-and-term-links), a [term-link](https://github.com/opennars/opennars/wiki/Types-of-Links:-task-and-term-links), or something else.
 
 Budget Value is a composition of three rational numbers in the range [0,1]: _priority_, _durability_ and _quality_.
 
 ### Priority
 
-A **[bag](https://github.com/opennars/opennars/wiki/System-Memory-(bag,-overall-structure))** is a data structure that is similar to a priority queue, except that the **priority** of each item in it does not indicate the _order_ by which it is removed, but the _probability_ for that to happen. Therefore, the priority of an item may correspond to its importance or urgency, depending on the type of the item. Intuitively, it expresses how "active" the item is.
+A **[bag](https://github.com/opennars/opennars/wiki/Memory-Overview#bag-data-structure)** is a data structure that is similar to a priority queue, except that the **priority** of each item in it does not indicate the _order_ by which it is removed, but the _probability_ for that to happen. Therefore, the priority of an item may correspond to its importance or urgency, depending on the type of the item. Intuitively, it expresses how "active" the item is.
 
 Accurately speaking, the priority of an item is positively correlated with its probability to be selected in the next round of selection within the bag, that is, the higher its priority, the higher its probability to be selected. Moreover, priority is a _relative_ measurement, since the actual probability for an item to be selected not only depends on its own priority value, but also the priority values of the other items in the same bag at the moment. 
 
