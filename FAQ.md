@@ -26,6 +26,8 @@
   Conceptually, NARS can be implemented as a paralleled or distributed system, since its concepts serves as storage and processing units that are independent of each other. However, the current software is not designed to support parallel inference.
 
 * **Is some ”convergence” reached when continuing steps after last input?**
+  
+  This never happens for non-trivial knowledge. It may be the case that the best answer is found after some finite time for a system which doesn't receive any new input. But this is not a usual situation of a AGI system.
 
 ### Software FAQ
 
