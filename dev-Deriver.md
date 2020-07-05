@@ -1,4 +1,4 @@
-The deriver consumes one premise or two premises, which are sentences, and computes conclusions with functions. These functions implement the derivation rules of NAL.
+The deriver consumes one premise or two premises, which are sentences, and computes conclusions with functions. These functions implement the derivation rules of [NAL](Non-Axiomatic-Logic-(NAL),-the-logic-behind-OpenNARS).
 
 A implementation has to filter the applicable rules by matching the premises to the premises of each rule.
 
