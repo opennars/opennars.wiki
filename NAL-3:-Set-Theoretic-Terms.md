@@ -1,4 +1,5 @@
 [specification NAL-3](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=35)
+
 ------------------------- **Compound composition, two premises** -------------------------------------
 
 `//Swan is a type of swimmer.`
