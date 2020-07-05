@@ -11,38 +11,38 @@ In the current design, NAL consists of 9 layers in 4 groups, in the sense that i
 ## [Group 1] Basic Inference
 The simplest non-axiomatic logic, with atomic terms and single copula.
 
-### [NAL-1](NAL-1:-Basic-Syntax,-Semantics-and-Inference-Rules)
+### [NAL-1](https://github.com/opennars/opennars/wiki/NAL-1:-Basic-Syntax,-Semantics-and-Inference-Rules)
 [NAL-1](NAL-1:-Basic-Syntax,-Semantics-and-Inference-Rules) is a logical core of NAL. The statements in it are all _inheritance_ statements with an atomic _subject_ and an atomic _predicate_. The meaning of a term is defined as its _extension_ and _intension_. The truth value of a statement consists of a _frequency_ value and a _confidence_ value. The inference rules include local rules (_revision_ and _choice_), forward syllogism (_deduction, induction, abduction_), and backward syllogism (question derivation).
 
 ## [Group 2] First-Order Inference
 Extending the logic by introducing compound terms and derived copulas, using ideas in set theory, while still keeping the term vs. statement distinction.
 
-### [NAL-2](NAL-2:-Derivative-Copulas)
+### [NAL-2](https://github.com/opennars/opennars/wiki/NAL-2:-Derivative-Copulas)
 [NAL-2](NAL-2:-Derivative-Copulas) adds _similarity, instance_, and _property_ copulas that are all defined using _inheritance_ copula. Also introduced are sets with a singular instance or property.
 
-### [NAL-3](NAL-3:-Set-Theoretic-Terms)
+### [NAL-3](https://github.com/opennars/opennars/wiki/NAL-3:-Set-Theoretic-Terms)
 [NAL-3](NAL-3:-Set-Theoretic-Terms) introduces compound terms in its general form, using set-theoretic connectors _intersection_ and _difference_.
 
-### [NAL-4](NAL-4:-Relational-Terms)
+### [NAL-4](https://github.com/opennars/opennars/wiki/NAL-4:-Relational-Terms)
 [NAL-4](NAL-4:-Relational-Terms) maps arbitrary (non-copula) relations into _inheritance_, with the help of _product_ and _image_ connector.
 
 ## [Group 3] Higher-Order Inference
 By dropping the term vs. statement distinction, NAL is extended to include statements-about-statements, and can do inference on them, using ideas from propositional logic and predicate logic.
 
-### [NAL-5](NAL-5:-Statements-as-Terms)
+### [NAL-5](https://github.com/opennars/opennars/wiki/NAL-5:-Statements-as-Terms)
 [NAL-5](NAL-5:-Statements-as-Terms) introduce _implication_ and _equivalence_ as isomorphic to _inheritance_ and _similarity_, respectively. It also contains additional rules that are specific to statement-level inference, such as _negation_.
 
-### [NAL-6](NAL-6:-Variable-Terms)
+### [NAL-6](https://github.com/opennars/opennars/wiki/NAL-6:-Variable-Terms)
 [NAL-6](NAL-6:-Variable-Terms) introduces _variable terms_ into NAL. Consequently, the extensional statements and intensional statements can be expressed and processed separately. The logic can also carry out hypothetical and abstract inference.
 
 ## [Group 4] Procedural Inference
 Using the ideas from logic programming, _event_, _operation_, and _goal_ are introduced into NAL as special types of _statement_, to give the logic the ability of real-time perception and action.
 
-### [NAL-7](NAL-7:-Events-as-Statements)
+### [NAL-7](https://github.com/opennars/opennars/wiki/NAL-7:-Events-as-Statements)
 [NAL-7](NAL-7:-Events-as-Statements) defines an _event_ as a statement with a time-dependent truth-value, therefore allows time to be expressed and processed as a special type of conceptual relation. Also introduced is an internal clock that provides a subjective time. Consequently, the system can carry out temporal and causal inference.
 
-### [NAL-8](NAL-8:-Operations-and-Goals-as-Events)
+### [NAL-8](https://github.com/opennars/opennars/wiki/NAL-8:-Operations-and-Goals-as-Events)
 In [NAL-8](NAL-8:-Operations-and-Goals-as-Events) procedural interpretation is applied to certain events to express _operations_, and the desired events can become _goals_ to be achieved by the system itself by executing proper operations.  In this way, declarative, episodic, and procedural knowledge are unified, and the system gets sensorimotor capability using plug-in sensors and actuators. Cognitive functions like perception, planning, skill-learning, and problem-solving can be uniformly carried out.
 
-### [NAL-9](NAL-9:-Self-Monitoring-and-Self-Control)
+### [NAL-9](https://github.com/opennars/opennars/wiki/NAL-9:-Self-Monitoring-and-Self-Control)
 In [NAL-9](NAL-9:-Self-Monitoring-and-Self-Control), a set of built-in mental operators are defined to support self-awareness, self-control, and [introspective inference](https://github.com/opennars/opennars/wiki/Introspective-Inference) page for more details.
