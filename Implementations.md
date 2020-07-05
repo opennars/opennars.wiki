@@ -19,3 +19,4 @@ ordered by popularity, completeness of implementation, availability of executabl
 | [NARS 4.1](https://www.aaai.org/Papers/AAAI/2000/AAAI00-204.pdf) | Pei Wang | No | R | Abandoned
 
 # Programs which use NAL for inference
+[ANSNA](https://github.com/patham9/ANSNA)<br />
