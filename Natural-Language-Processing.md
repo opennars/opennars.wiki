@@ -177,4 +177,5 @@ or
 will also compete for priority. Interpretation and understanding of natural language is same like interpreting and understanding its environment, a ever-changing process which demands intelligence.
 
 # References
-\[NLP\][Natural Language Processing by Reasoning and Learning](http://www.cis.temple.edu/~pwang/Publication/NLP.pdf)
+\[NLP\][Natural Language Processing by Reasoning and Learning](http://www.cis.temple.edu/~pwang/Publication/NLP.pdf)<br />
+\[NLP-RL\][Natural Language Processing by Reasoning and Learning: Draft for Comments](https://cis.temple.edu/~pwang/Writing/NLP-RL.pdf)<br />
