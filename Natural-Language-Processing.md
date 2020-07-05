@@ -175,3 +175,6 @@ or
 `<(&/,<eat --> word>,<fish --> word>) =/> <(*,CAT,FISH) --> EATS>>.`
 
 will also compete for priority. Interpretation and understanding of natural language is same like interpreting and understanding its environment, a ever-changing process which demands intelligence.
+
+# Referneces
+\[NLP\][Natural Language Processing by Reasoning and Learning](http://www.cis.temple.edu/~pwang/Publication/NLP.pdf)
