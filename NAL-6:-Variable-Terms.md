@@ -1,3 +1,5 @@
+[specification NAL-6](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=55)
+
 ------------------------- **Variable unification** -------------------------------------
 
 `//If something is a bird, then it is a flyer.`
