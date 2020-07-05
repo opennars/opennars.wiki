@@ -1,3 +1,5 @@
+[specification NAL-1](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=17)
+
 ---------------------------------------------- **Revision** ----------------------------------------------------``
 ```
 // Bird is a type of swimmer.
