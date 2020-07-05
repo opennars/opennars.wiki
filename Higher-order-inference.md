@@ -28,7 +28,7 @@ Given the correspondence, most first-order inference rules can be mapped isomorp
 
 ### Negation
 
-In first-order NAL, there is no "term negation" (so "non-bird" is not a valid concept), but only "term difference" (so "animals other than birds" is a valid concept). In higher-order NAL, statement-level negation is introduced. For a statement with a NAL truth-value, the truth-value of its negation is obtained by switching its positive and negative evidence, so for the statement _S. %f;c%_, its negation is (--, S). _%1-f; c%_.
+In first-order NAL, there is no "term negation" (so "non-bird" is not a valid concept), but only "term difference" (so "animals other than birds" is a valid concept). In higher-order NAL, statement-level negation is introduced. For a statement with a NAL truth-value, the truth-value of its negation is obtained by switching its positive and negative evidence, so for the statement `S. %f;c%`, its negation is `(--, S). %1-f; c%`.
 
 For an embedded statement, its negation is the same as binary (Boolean) negation.
 
