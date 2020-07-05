@@ -6,7 +6,7 @@ Since in Narsese a statement can be used as a term in a compound term (including
 
 When a statement has another statement as a component, it is referred to as a "higher-order statement", and the inference on it "higher-order inference". The embedded statement in another statement can be higher-order itself, and there is no limit on the level of embedding, though complicated statements formed in this way will get less and less attention, and is easily forgotten soon. In a higher-order statement, only the outer-most statement gets a NAL truth-value, while all the component-statements in it get binary truth-values (true/false).
 
-For example consider statement: _<(*, {Peter}, {<sky --> [blue]>}) --> say>. %f;c%_ ("Peter says that the sky is blue"), here the entire statement has a NAL truth value, while the term  _<sky --> [blue]> _ is a statement itself, with a binary truth-value (as being "true").
+For example consider statement: `<(*, {Peter}, {<sky --> [blue]>}) --> say>. %f;c%` ("Peter says that the sky is blue"), here the entire statement has a NAL truth value, while the term  `<sky --> [blue]>` is a statement itself, with a binary truth-value (as being "true").
 
 ### Stement-level copulas
 
