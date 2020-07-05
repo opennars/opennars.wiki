@@ -1,3 +1,5 @@
+[specification NAL-2](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=29)
+
 ---------------------------------------------- **Revision** ----------------------------------------------------
 
 `// Robin is similar to swan.`
