@@ -1,3 +1,5 @@
+[specification NAL-4](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=41)
+
 ------------------------- **Structural Transformation** -------------------------------------
 
 `//An acid and a base can have a reaction.`
