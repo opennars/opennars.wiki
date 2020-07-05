@@ -12,16 +12,17 @@ For example consider statement: _<(*, {Peter}, {<sky --> [blue]>}) --> say>. %f;
 
 NAL-5 introduces two copulas that are defined only between statement, **implication** (==>) and **equivalence** (<=>), intuitively corresponding to "if then" and "if and only if", respectively. _Implication_ and _equivalence_ are defined similarly to _inheritance_ and _similarity_ and therefore one can establish correspondence between of first and higher order inference. See the table below:
 
-**First-Order <--------------------------> Higher-Order** <br/>
-_term <---------------------------------> statement_<br/>
-_inheritance <--------------------------> implication_<br/>
-_similarity <---------------------------> equivalence_<br/>
-_subject <------------------------------> antecedent_<br/>
-_predicate <----------------------------> consequent_<br/>
-_extension <----------------------------> sufficient condition_<br/>
-_intension <----------------------------> necessary condition_<br/>
-_extensional intersection <-------------> conjunction_<br/> 
-_intensional intersection <-------------> disjunction_<br/>
+| First-Order | Higher-Order |
+|--|--|
+| _term_ | _statement_ |
+| _inheritance_ | _implication_ |
+| _similarity_ | _equivalence_ |
+| _subject_ | _antecedent_ |
+| _predicate_ | _consequent_ |
+| _extension_ | _sufficient condition_ |
+| _intension_ | _necessary condition_ |
+| _extensional intersection_ | _conjunction_ |
+| _intensional intersection_ | _disjunction_ |
 
 Given the correspondence, most first-order inference rules can be mapped isomorphically to higher-order. Some term connectors (such as sets, product, and images) treat statements as ordinary terms, so the related inference rules are used in both first-order and higher-order inference without any change.
 
