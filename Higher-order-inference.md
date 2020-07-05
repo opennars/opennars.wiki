@@ -1,4 +1,4 @@
-The content described on this page is part of [NAL-5](https://github.com/opennars/opennars/wiki/Non-Axiomatic-Logic-(NAL),-the-logic-behind-OpenNARS)
+The content described on this page is part of [NAL-5](https://github.com/opennars/opennars/wiki/Non-Axiomatic-Logic-(NAL),-the-logic-behind-OpenNARS#nal-5)
 
 ### Statement as term
 
