@@ -5,7 +5,7 @@ ordered by popularity, completeness of implementation, availability of executabl
 
 | Name | Author | Opensource? | Research/Application  | Development Status |
 |--|--|--|--|--|
-| [OpenNARS for Application](https://github.com/opennars/OpenNARS-for-Applications) | Patrick | Yes | A | Active 
+| [OpenNARS for Application](https://github.com/opennars/OpenNARS-for-Applications) | Patrick / NARS team | Yes | A | Active 
 | [OpenNARS for Research](https://github.com/opennars/opennars) | Pei Wang / NARS team | Yes | R | Active
 | [ALANN2018](https://github.com/opennars/ALANN2018) | Tony | Yes | R | Inactive
 | [ALANN2015](https://github.com/opennars/ALANN2015) | Tony | Yes | R | Abandoned
