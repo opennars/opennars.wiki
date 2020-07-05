@@ -1,5 +1,5 @@
 A Memory-System here refers to a _conceptual_ component of an implementation that 
-manages a set of concepts which are addressed by a name, which is a term. It has to limit the number of concepts to a fixed maximal amount to keep the system under AIKR.
+manages a set of concepts which are addressed by a name, which is a term. It has to limit the number of concepts to a fixed maximal amount to keep the system under AIKR. See also [here](Memory-Overview) for a more detailed discussion.
 
 The memory system can be implemented with a "[abstract data type](https://en.wikipedia.org/wiki/Abstract_data_type)"(ADT) which has the methods listed on this page.
 
