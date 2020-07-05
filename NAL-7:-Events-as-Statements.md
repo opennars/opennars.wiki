@@ -1,3 +1,5 @@
+[specification NAL-7](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=61)
+
 ------------------------- **Temporal deduction/explification** ----------------------------------
 
 `//Someone enter the room_101 after he open the door_101`
