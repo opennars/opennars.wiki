@@ -4,6 +4,12 @@ manages a set of concepts which are addressed by a name, which is a term. It has
 The memory system can be implemented with a "[abstract data type](https://en.wikipedia.org/wiki/Abstract_data_type)"(ADT) which has the methods listed on this page.
 
 Note that the method queryByTerm() can be implemented with versions which only consider temporal sentences (with a predictive implication etc.) by subject or predicate.
+
+# Requirements
+* memory need must stay under bounded max size (because of AIKR)
+* query must be answered with max time (because of AIKR)
+* lookup should be O(1) or O(n log n), because a short working cycle is favorable over a larger one
+
 ## queryByTerm(term) -> Concept
 Returns the concept by name of the concept. Can return no result if no concept is named by the term.
 ## conceptualize(sentence)
