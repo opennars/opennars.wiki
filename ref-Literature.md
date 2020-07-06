@@ -7,3 +7,7 @@
 | [Case-by-case problem solving](http://www.cis.temple.edu/~pwang/Publication/CaseByCase.pdf) | problem solving, resource allocation |
 | [Computation and Intelligence in Problem Solving](http://www.cis.temple.edu/~pwang/Writing/computation.pdf) | problem solving, resource allocation |
 | [The Emotional Mechanisms in NARS](http://www.cis.temple.edu/~pwang/Publication/emotion.pdf) | emotion |
+
+# see also
+
+[selected papers](https://cis.temple.edu/~pwang/papers.html)
