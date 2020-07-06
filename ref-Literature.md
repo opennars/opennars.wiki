@@ -10,4 +10,4 @@
 
 # see also
 
-[selected papers](https://cis.temple.edu/~pwang/papers.html)
+[selected papers of Pei Wang](https://cis.temple.edu/~pwang/papers.html)
