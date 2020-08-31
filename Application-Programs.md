@@ -3,7 +3,7 @@
 
 ***
 
-### Introduction
+## Introduction
 
 Roughly speaking, there will be three types of NARS:
 
@@ -13,7 +13,7 @@ Roughly speaking, there will be three types of NARS:
 
 Since NARS is now very stable and has reached a certain value of stability and completeness, we decided to create first application examples, also to proof that NARS works in domains where usual a lot of domain knowledge and special algorithms are needed, also domains where usually numerical learning algorithms are applied are shown. In all these examples, NARS is used and no special domain knowledge is input. (although NARS can make use of such knowledge) Usually AI in such domains is unable to master other such domains without programmatical changes and reconfigurations, or even more important, is not able to take knowledge from one domain to the other even if some situations might be similar and be solvable by similar solutions.
 
-### Test Chamber
+## Test Chamber
 
 Originally built just to be able to visualize the existing NAL8 examples, it is now our most complex application example, there you can built arbitrary logic circuits, combine doors and lights with switches, create machines which produce pizza, build arbitrary mazes the system has to solve on the fly, where the structure of the circuits are not known to NARS (if not especially told). This example will one day show the difference between narrow AI and general AI very clearly, and already now is a source of very interesting results.
 
@@ -69,7 +69,7 @@ Need of resources: if "need pizza" is activated, a hunger goal will show up in N
 
 ![testchamber](https://cloud.githubusercontent.com/assets/11791925/6994213/5a8a3f5e-db43-11e4-8097-fe40c33d5f2b.png)
 
-####Rover
+## Rover
 
 This is a usual reinforcement learning example, except that the input space is so complex that usually a classifier is applied. NARS has to correlate sequences of actions itself with getting the reward from its body when an object has been catched, like a simple lifeform searching for food, driven by body rewards.
 
