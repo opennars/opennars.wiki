@@ -75,25 +75,25 @@ This is a usual reinforcement learning example, except that the input space is s
 
 ![rover](https://cloud.githubusercontent.com/assets/11791925/6994215/75e88512-db43-11e4-964f-2f2d82151b0e.png)
 
-####Tic Tac Toe
+## Tic Tac Toe
 
 This example is our first board game. Board games have a lot of implicit assumptions we are not aware of when we play them: Objects stay where they are until someone moves them. The board situations are most times not dependent on time at all, most times not even on how the situation looked like previously. Where a stone is at a certain position there can't be another one at the same place, nor can a stone be at different positions in the same game situation. Randomized things may not happen for a certain reason even if there is always some artificial reason to find for something happening. This example shows the extreme case, where not only the board game rules have to be learnt, but also typical assumptions of board games itself. In order to give information of whether NARS thinks about a certain board position, the current priority of the tile is visualized with color.
 
 ![nartactoe](https://cloud.githubusercontent.com/assets/11791925/6994217/8a64930a-db43-11e4-9bc0-324669fc46fa.png)
 
-####Nario
+## Nario (deprecated)
 
 More complex games like jumps and runs usually have a lot more than above, logical strict coherences in the environment, physical dynamics, partial observability, and so on. AI which plays such games usually knows everything (has a complete model), or has tremendous training time or computational resources in order to deal with such domains. Here you can watch NARS starting from no knowledge, learning to jump over obstacles and so on.
 
 ![nario](https://cloud.githubusercontent.com/assets/11791925/6994223/a0cee2f8-db43-11e4-94cf-e1fd6f4a1fd6.png)
 
-####Predict
+## Predict
 
 This example uses NARS to predict the future values of an observed curve: This is where knowledge about often used functions like sine can help a lot, but also here we decided to don't tell the system about anything by default, so that it has to built logic on how the values may behave in future entirely on its own.
 
 ![predict](https://cloud.githubusercontent.com/assets/11791925/6994227/b5020c6e-db43-11e4-9150-c6aa4ee797b6.png)
 
-####Natural Language and Structure Learning
+## Natural Language and Structure Learning
 
 Besides the fact that the input window gives information about syntax error in your Narsese, input is not restricted to Narsese. You can put in any data you can think of, in which case it will be up to NARS to make sense of it in the current situation (for example in the examples).
 
@@ -105,4 +105,4 @@ Such a input will be transformed to
 <(*,word-tom,word-is,word-the,word-brother,word-of,word-me) --> linepart>. :|: %1.00;0.90%
 ```
 
-where the words are changed automatically so that the words won't conflict with the concepts the words represent. See [Natural Language Processing](https://github.com/opennars/opennars/wiki/Natural-Language-Processing) wiki page for more information of how such a input will be interpreted according to the current situation. Also "Natural Language Processing by Reasoning and Learning" is relevant here: http://www.cis.temple.edu/~pwang/Publication/NLP.pdf
+where the words are changed automatically so that the words won't conflict with the concepts the words represent. See [Natural Language Processing](https://github.com/opennars/opennars/wiki/Natural-Language-Processing) wiki page for more information of how such a input will be interpreted according to the current situation. Also "Natural Language Processing by Reasoning and Learning" is relevant here: [paper](http://www.cis.temple.edu/~pwang/Publication/NLP.pdf)
