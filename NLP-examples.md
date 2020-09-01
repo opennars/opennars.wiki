@@ -9,4 +9,4 @@ Note further that a NLP translation should be possible in both direction, that i
 <br />
 <br />
 // tim and tom think that they need help<br />
-`<((tim & tom) * <((tim & tom)*help) --> need>) --> reasons>.`<br />
+`<(({tim} & {tom}) * <(({tim} & {tom})*help) --> need>) --> reasons>.`<br />
