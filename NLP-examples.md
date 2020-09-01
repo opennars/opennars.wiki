@@ -6,8 +6,7 @@ Note further that a NLP translation should be possible in both direction, that i
 // tom has pointy ears and he is human.<br />
 // tom has pointy ears and is human.<br />
 `<((has /1 ([pointy] & ears)) & {tom}) --> human>.`<br />
-
 <br />
 <br />
 // tim and tom think that they need help<br />
-`\<\(\(tim \& tom`<br />
+`<((tim & tom) * <((tim & tom)*help) --> need>) --> reasons>.`<br />
