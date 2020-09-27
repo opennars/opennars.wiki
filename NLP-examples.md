@@ -24,6 +24,6 @@ or<br />
 `<(*,{tom},(hairOf /2 anna)) --> like>.`<br />
 
 # is-in relationship
-// francesco is programming pepper in the lab
+// francesco is programming pepper in the lab<br />
 `<francesco --> (programs /1 pepper)>.`<br />
 `<pepper --> (in /1 lab)>.`<br />
