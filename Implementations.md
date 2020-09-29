@@ -12,7 +12,7 @@ ordered by popularity, completeness of implementation, availability of executabl
 | [19NAR2](https://github.com/PtrMan/19NAR2) | Robert | Yes | \(R\) | Abandoned
 | [NaExp19-2](https://github.com/PtrMan/NaExp19-2) | Robert | Yes | R | Abandoned
 | [Narchy](https://gitlab.com/sseehh/narchy) | sseehh | Yes | R? | Active
-| [(unnamed)](https://gitlab.com/Zeldhoron/nars-attempts) | Zeldhoron | yes | R | Active(?)
+| [(unnamed)](https://gitlab.com/Zeldhoron/nars-attempts) | Zeldhoron | Yes | R | Active(?)
 | [Narjure](https://github.com/opennars/Narjure) | Patrick & Tony | Yes | R | Abandoned
 | [Applied NARS](https://www.applied-nars.com/software/download) | Pavol Durisek | No | A? |Abandoned
 | DNARS [[1]](http://nardus.mpn.gov.rs/bitstream/handle/123456789/1694/Disertacija.pdf) [[2]](https://www.tandfonline.com/doi/pdf/10.1080/17517575.2018.1482567?casa_token=uGe3ge-dubEAAAAA:YpUOgxgDdB3lgaiqGCrfVuxiVgRuMsWRKyOwbAUkmkbrAB7BToGbnv1DV89S9xQ_-a7nho_ldRIA) | Dejan Mitrovic | No | R? |
