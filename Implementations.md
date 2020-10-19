@@ -5,12 +5,12 @@ ordered by popularity, completeness of implementation, availability of executabl
 
 | Name | Author | Opensource? | Research/Application  | Development Status | Date of first impl |
 |--|--|--|--|--|--|
-| [OpenNARS for Application](https://github.com/opennars/OpenNARS-for-Applications) | Patrick / NARS team | Yes | A | Active | 
+| [OpenNARS for Application](https://github.com/opennars/OpenNARS-for-Applications) | Patrick / NARS team | Yes | A | Active | 2019
 | [OpenNARS for Research](https://github.com/opennars/opennars) | Pei Wang / NARS team | Yes | R | Active | 1997
 | [ALANN2018](https://github.com/opennars/ALANN2018) | Tony | Yes | R | Inactive | 
 | [ALANN2015](https://github.com/opennars/ALANN2015) | Tony | Yes | R | Abandoned | 
-| [19NAR2](https://github.com/PtrMan/19NAR2) | Robert | Yes | \(R\) | Abandoned | 
-| [NaExp19-2](https://github.com/PtrMan/NaExp19-2) | Robert | Yes | R | Abandoned | 
+| [19NAR2](https://github.com/PtrMan/19NAR2) | Robert | Yes | \(R\) | Abandoned | 2019
+| [NaExp19-2](https://github.com/PtrMan/NaExp19-2) | Robert | Yes | R | Abandoned | 2019
 | [Narchy](https://gitlab.com/sseehh/narchy) | sseehh | Yes | R? | Active | 
 | [(unnamed)](https://gitlab.com/Zeldhoron/nars-attempts) | Zeldhoron | Yes | R | Active(?) | 2020
 | [Narjure](https://github.com/opennars/Narjure) | Patrick & Tony | Yes | R | Abandoned | 
