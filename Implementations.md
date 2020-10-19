@@ -20,7 +20,7 @@ ordered by popularity, completeness of implementation, availability of executabl
 | [NARS 4.1](https://www.aaai.org/Papers/AAAI/2000/AAAI00-204.pdf) | Pei Wang | No | R | Abandoned | 2000?
 | [NARS 3.5](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.53.7363&rep=rep1&type=pdf) | Pei Wang | No | R | Abandoned | 1994-1995 *
 
-* Rigid Flexibility: The Logic of Intelligence - page 355
+\* Rigid Flexibility: The Logic of Intelligence - page 355
 
 # Programs which use NAL for inference
 [ANSNA](https://github.com/patham9/ANSNA)<br />
