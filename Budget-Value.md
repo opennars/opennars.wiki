@@ -24,6 +24,8 @@ Ideally, the priority values of all data items in the system should decay all th
 
 Quality shows the long-term significance of a data item to the system, independent to the current context. It is evaluated differently for different types of item and may be adjusted according to the collected feedback on the usage of the item.
 
+Quality is a measure for "did the selection of the data item led to find answers to questions, or to the fulfillment of a goal?", and more generic considerations such as "how much evidence was summarized by the inference?" \[[An Attentional Control Mechanism for Reasoning and Learning - page 5)](http://agi-conf.org/2020/wp-content/uploads/2020/06/AGI-20_paper_51.pdf)\] .
+
 In the OpenNARS implementation, the quality value of an item corresponds to a priority value that does not decay anymore, so can be seen as its "baseline activation".
 
 ## Budget-Value Properties
