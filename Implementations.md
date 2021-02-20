@@ -19,10 +19,12 @@ ordered by popularity, completeness of implementation, availability of executabl
 | [JuNARS](https://github.com/AIxer/Junars) | "AIxer" | (Yes) | R(?) | active? | 
 | [NARS 4.1](https://www.aaai.org/Papers/AAAI/2000/AAAI00-204.pdf) | Pei Wang | No | R | Abandoned | 2000?
 | [NARS 3.5](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.53.7363&rep=rep1&type=pdf) | Pei Wang | No | R | Abandoned | 1994-1995 *
+| NARS 2.0 | Pei Wang | ? | R | Abandoned | 1992 ***
 | NARS 1.0 | Pei Wang | Yes? | R | Abandoned | 1986 **
 
 \* Rigid Flexibility: The Logic of Intelligence - page 355
 \** https://groups.google.com/g/open-nars/c/4ftNRfTx0sg/m/NO_L_rd2CwAJ
+\*** Pei Wang Phd thesis
 
 # Programs which use NAL for inference
 [ANSNA](https://github.com/patham9/ANSNA)<br />
