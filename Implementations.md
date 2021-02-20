@@ -11,7 +11,7 @@ ordered by popularity, completeness of implementation, availability of executabl
 | [ALANN2015](https://github.com/opennars/ALANN2015) | Tony | Yes | R | Abandoned | 2015
 | [19NAR2](https://github.com/PtrMan/19NAR2) | Robert | Yes | \(R\) | Abandoned | 2019
 | [NaExp19-2](https://github.com/PtrMan/NaExp19-2) | Robert | Yes | R | Abandoned | 2019
-| [Narchy](https://gitlab.com/sseehh/narchy) | sseehh | Yes | R? | Active | 
+| [Narchy](https://gitlab.com/sseehh/narchy) | sseehh | Yes | R? | Active | 1997
 | [(unnamed)](https://gitlab.com/Zeldhoron/nars-attempts) | Zeldhoron | Yes | R | Active(?) | 2020
 | [Narjure](https://github.com/opennars/Narjure) | Patrick & Tony | Yes | R | Abandoned | 
 | [Applied NARS](https://www.applied-nars.com/software/download) | Pavol Durisek | No | A? | Abandoned | 
