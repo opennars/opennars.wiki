@@ -7,7 +7,7 @@ ordered by popularity, completeness of implementation, availability of executabl
 |--|--|--|--|--|--|
 | [OpenNARS for Application](https://github.com/opennars/OpenNARS-for-Applications) | Patrick / NARS team | Yes | A | Active | 2019
 | [OpenNARS for Research](https://github.com/opennars/opennars) | Pei Wang / NARS team | Yes | R | Active | 1997
-| [ALANN2018](https://github.com/opennars/ALANN2018) | Tony | Yes | R | Inactive | 
+| [ALANN2018](https://github.com/opennars/ALANN2018) | Tony | Yes | R | Inactive | 2018
 | [ALANN2015](https://github.com/opennars/ALANN2015) | Tony | Yes | R | Abandoned | 2015
 | [19NAR2](https://github.com/PtrMan/19NAR2) | Robert | Yes | \(R\) | Abandoned | 2019
 | [NaExp19-2](https://github.com/PtrMan/NaExp19-2) | Robert | Yes | R | Abandoned | 2019
