@@ -35,7 +35,7 @@ Narsese is the formal language used by NARS for internal representation and exte
                     | "==>"                                   (* implication *)
                     | "=/>"                                   (* predictive implication *)
                     | "=|>"                                   (* concurrent implication *)
-                    | "=\\>"                                  (* =\> retrospective implication *)
+                    | "=\>"                                  (* =\> retrospective implication *)
                     | "<=>"                                   (* equivalence *)
                     | "</>"                                   (* predictive equivalence *)
                     | "<|>"                                   (* concurrent equivalence *)
@@ -60,7 +60,7 @@ Narsese is the formal language used by NARS for internal representation and exte
         op-int-set::= "["                                     (* intensional set *)
         op-ext-set::= "{"                                     (* extensional set *)
        op-negation::= "--"                                    (* negation *)
-      op-int-image::= "\\"                                    (* \ intensional image *)
+      op-int-image::= "\"                                    (* \ intensional image *)
       op-ext-image::= "/"                                     (* extensional image *)
          op-multi ::= "&&"                                    (* conjunction *)
                     | "*"                                     (* product *)
@@ -78,7 +78,7 @@ Narsese is the formal language used by NARS for internal representation and exte
 
             tense ::= ":/:"                                   (* future event *)
                     | ":|:"                                   (* present event *)
-                    | ":\\:"                                  (* :\: past event *)
+                    | ":\:"                                  (* :\: past event *)
           
            desire ::= truth                                   (* same format, different interpretations *)
             truth ::= <"%">frequency[<";">confidence]<"%">    (* two numbers in [0,1]x(0,1) *)
