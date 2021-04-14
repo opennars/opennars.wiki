@@ -78,7 +78,7 @@ Narsese is the formal language used by NARS for internal representation and exte
 
             tense ::= ":/:"                                   (* future event *)
                     | ":|:"                                   (* present event *)
-                    | ":\:"                                  (* :\: past event *)
+                    | ":\:"                                   (* past event *)
           
            desire ::= truth                                   (* same format, different interpretations *)
             truth ::= <"%">frequency[<";">confidence]<"%">    (* two numbers in [0,1]x(0,1) *)
