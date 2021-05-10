@@ -1,5 +1,11 @@
 [specification NAL-7](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.167.2069&rep=rep1&type=pdf#page=61)
 
+all rules:
+| rule | TV-function |
+| -- | -- |
+| `a, b \|- a =/> b` | induction |
+| `a, b \|- (a &/ b)` | intersection |
+
 ------------------------- **Temporal deduction/explification** ----------------------------------
 
 `//Someone enter the room_101 after he open the door_101`
