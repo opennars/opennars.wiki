@@ -27,17 +27,18 @@ Compound terms can be introduced as they are into system's experience or built f
 There are the following compositional rules:
 
 **Extensional Intersection/Difference** <br/>
-{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T1 ∪ T2) --> M \<F union is applied> <br/>
-{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T1 ∩ T2) --> M \<F intersection is applied> <br/>
-{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T1 ⊖ T2) --> M \<F difference is applied> <br/>
-{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T1 ⊖ T2) --> M <F' difference is applied> <br/>
-
-**Intensional Intersection/Difference** <br/>
 {M --> T1 <f1, c1>, M --> T2 <f2, c2>} |-- M --> (T1 ∩ T2) \<F intersection is applied> <br/>
 {M --> T1 <f1, c1>, M --> T2 <f2, c2>} |-- M --> (T1 ∪ T2) \<F union is applied> <br/>
 {M --> T1 <f1, c1>, M --> T2 <f2, c2>} |-- M --> (T1 - T2) \<F difference is applied> <br/>
-{M --> T1 <f1, c1>, M --> T2 <f2, c2>} |-- M --> (T1 - T2) <F' difference is applied> <br/>
+{M --> T1 <f1, c1>, M --> T2 <f2, c2>} |-- M --> (T2 - T1) <F' difference is applied> <br/>
 <br/>
+
+**Intensional Intersection/Difference** <br/>
+{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T1 ∪ T2) --> M \<F intersection is applied> <br/>
+{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T1 ∩ T2) --> M \<F union is applied> <br/>
+{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T1 ⊖ T2) --> M \<F difference is applied> <br/>
+{T1 --> M <f1, c1>, T2 --> M <f2, c2>} |-- (T2 ⊖ T1) --> M <F' difference is applied> <br/>
+
 
 Please see that in the above rules the conclusion is not between  two **unshared** terms in the premises instead it is happening between the shared term and a compound term composed by the other two. Therefore these rules are referred as compositional rather than syllogistic, however the truth value of a conclusion is being computed using same truth functions as syllogistic rules. Also important aspect that terms T1 and T2 are different and premises cannot have overlapping evidential bases. 
 
