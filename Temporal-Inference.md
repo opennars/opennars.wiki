@@ -20,10 +20,10 @@ These two temporal relations are not used alone but are combined with statement-
 
 There are also the temporal variants of the copulas _implication_ and _equivalence_ (defined in NAL-5). For an implication statement _<S ==> T>_ where _S_ and _T_ are events, three different temporal relations are established:
 * _<S =/> T>_ means _S_ happens before _T_, the statement is called “predictive implication”, where _S_ is called a sufficient precondition of _T_, and _T_ a necessary postcondition of _S_.
-* _<S =\> T>_ means _S_ happens after _T_, the statement is called “retrospective implication”, where _S_ is called a sufficient postcondition of _T_, and _T_ a necessary precondition of _S_.
+* _<S =\\> T>_ means _S_ happens after _T_, the statement is called “retrospective implication”, where _S_ is called a sufficient postcondition of _T_, and _T_ a necessary precondition of _S_.
 * _<S =|> T>_ means _S_ happens at the same time as _T_, the statement is called “concurrent implication”, where _S_ is called a sufficient co-condition of _T_, and _T_ a necessary co-condition of _S_.
 
-Similarly, there are three types of temporal _equivalence_ statement (predictive, retrospective, and concurrent) that are defined in a similar way: _<S </> T>_, _<T <\> S>_ and _<S <|> T>_. Since _<\>_ is the inverse of _</>_, it is not included in Narsese grammar. 
+Similarly, there are three types of temporal _equivalence_ statement (predictive, retrospective, and concurrent) that are defined in a similar way: _<S </> T>_, _<T <\\> S>_ and _<S <|> T>_. Since _<\\>_ is the inverse of _</>_, it is not included in Narsese grammar. 
 
 For more complicated temporal relations, additional terms are used to reduce them into the two basic relations. For example, "E1 proceeds E2 by 5 seconds" can be expressed as _(&/, E1, E3, E2)_, where E3 is the event for "5 seconds". Relational terms can also be used to represent the beginning, ending, and duration of an event.
 
