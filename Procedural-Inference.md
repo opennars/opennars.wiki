@@ -30,7 +30,7 @@ In this way, in the future NARS can serve as the mind of a robot, or a software 
 
 To the system, the meaning of (the content of) beliefs, goals, and actions are revealed by their relations with other terms, except that for actions it also include their relations with sensorimotor procedures, which can not be fully expressed in Narsese. Especially, the meaning each truth-bearing term (i.e., statement) is mainly revealed by its sufficient conditions and necessary conditions, some of them have a temporal attribute. For each action, its preconditions and consequences are represented mainly by implication and equivalence statements about the action.
 
-To make compound actions from component actions, the two major term operators are "sequential conjunction" ("&/") and "parallel conjunction" ("&/") (see [Temporal Inference](https://github.com/opennars/opennars/wiki/Temporal-Inference)). When applied to operations, they mean "sequential execution" and "parallel execution", respectively. Combined with sufficient conditions and necessary conditions, they can form all kinds of "programs" from the "instructions" provided by the operators.
+To make compound actions from component actions, the two major term operators are "sequential conjunction" ("&/") and "parallel conjunction" ("&|") (see [Temporal Inference](https://github.com/opennars/opennars/wiki/Temporal-Inference)). When applied to operations, they mean "sequential execution" and "parallel execution", respectively. Combined with sufficient conditions and necessary conditions, they can form all kinds of "programs" from the "instructions" provided by the operators.
 
 ***
 
