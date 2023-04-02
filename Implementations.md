@@ -9,7 +9,7 @@ ordered by popularity, completeness of implementation, availability of executabl
 | [OpenNARS for Research](https://github.com/opennars/opennars) | Pei Wang / NARS team | Yes | R | Active | 1997
 | [ALANN2018](https://github.com/opennars/ALANN2018) | Tony | Yes | R | Inactive | 2018
 | [ALANN2015](https://github.com/opennars/ALANN2015) | Tony | Yes | R | Abandoned | 2015
-| [NARS-Swift](https://github.com/maxeeem/NARS-Swift) | | Yes | R? | Active? 2023 | ?
+| [NARS-Swift](https://github.com/maxeeem/NARS-Swift) | Maxim Tarasov | Yes | R? | Active? 2023 | ?
 | [19NAR2](https://github.com/PtrMan/19NAR2) | Robert | Yes | \(R\) | Abandoned | 2019
 | [PyNARS](https://github.com/bowen-xu/PyNARS) | Bowen XU | Yes | R? | Active? 2023 | ?
 | [NARS-python](https://github.com/ccrock4t/NARS-Python) |  Christian H. | Yes | R? | Active? 2022 | ?
