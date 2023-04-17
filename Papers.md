@@ -68,7 +68,7 @@ Overview of papers on NARS
 | Formalization of Evidence: A Comparative Study |[pdf](https://web.archive.org/web/20140729191506/http://www.degruyter.com/view/j/jagi.2009.1.issue-1/v10229-011-0003-7/v10229-011-0003-7.xml?format=INT)|||uncertainty|
 | The Limitation of Bayesianism |[pdf](https://web.archive.org/web/20140729191506/http://www.cis.temple.edu/~pwang/Publication/Bayesianism.pdf)|||uncertainty|
 | Heuristics and Normative Models |[pdf](https://web.archive.org/web/20140729191506/http://www.cis.temple.edu/~pwang/Publication/heuristic.pdf)|||uncertainty|
-|Reasoning-Learning Systems Based on Non-Axiomatic Reasoning System Theory |[pdf](https://proceedings.mlr.press/v192/hammer22a/hammer22a.pdf)||||
+|Reasoning-Learning Systems Based on Non-Axiomatic Reasoning System Theory |[pdf](https://proceedings.mlr.press/v192/hammer22a/hammer22a.pdf)|2022|||
 ||||||
 | Assumptions of Decision-Making Models in AGI |[pdf](http://agi-conf.org/2015/wp-content/uploads/2015/07/agi15_wang_assumptions.pdf) |2015||decision-making|
 | Axiomatic Reasoning in NARS | [pdf](https://cis.temple.edu/tagit/publications/PAGI-TR-15.pdf) | 2022 |||
