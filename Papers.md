@@ -97,6 +97,12 @@ Overview of papers on NARS
 * discussion of AIKR
 * discussion of logic : truth value : degree of belief
 
+#### Computation and Intelligence in Problem Solving
+
+* intelligence: "intelligence mode" vs "computation mode"
+* problem solving
+* discussion of AIKR
+* discussion of autonomy
 
 #### A new approach for induction: From a nonaxiomatic logical point of view
 * discussion on how to derive the formula of a truth value function
