@@ -156,6 +156,10 @@ Why mathematical logic and computation theory cannot provide a foundation for AG
 #### Generalized Temporal Induction with Temporal Concepts in a Non-axiomatic Reasoning System
 * introduction of "temporal concepts"
 
+
+#### Artificial Intelligence: What it is, and what it should be
+* definition of "general purpose system"
+
 #### see also
 
 
