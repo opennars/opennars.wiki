@@ -88,6 +88,7 @@ Overview of papers on NARS
 | Neurosymbolic hybrid approach to driver collision warning | [pdf](https://arxiv.org/ftp/arxiv/papers/2203/2203.15076.pdf) |2022||application|
 |A reasoning based model for anomaly detection in the Smart City domain|[pdf](https://www.researchgate.net/profile/Patrick-Hammer-2/publication/343860214_A_Reasoning_Based_Model_for_Anomaly_Detection_in_the_Smart_City_Domain/links/5fdf481da6fdccdcb8e62c83/A-Reasoning-Based-Model-for-Anomaly-Detection-in-the-Smart-City-Domain.pdf)| 2020 ||application|
 |Generalized Diagnostics with the Non-Axiomatic Reasoning System (NARS)|[pdf](https://agi-conf.org/2019/wp-content/uploads/2019/07/paper_29.pdf)|2019||application|
+|LazyMiner: Project Report | [pdf](https://cis.temple.edu/tagit/publications/PAGI-TR-5.pdf) |||application|
 
 #### Non Axiomatic Reasoning System (Version 2.2)
 
