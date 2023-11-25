@@ -5,8 +5,10 @@ An attention system should distribute the resources in an as fair as possible wa
 # Known implementations
 ## OpenNARS for applications
 * very good attention system
+* algorithm: based on ALANN2018, which used priority queues to rank tasks
 ## ALANN2018
 * very good attention system
+* algorithm: used priority queues to rank tasks
 ## OpenNARS for research
 * was invented by Pei Wang
 * uses a tuple of (priority,duration,quality)
