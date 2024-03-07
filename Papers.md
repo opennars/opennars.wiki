@@ -79,7 +79,7 @@ Overview of papers on NARS
 |A metamodel and framework for artificial general intelligence from theory to practice|[pdf](https://arxiv.org/pdf/2102.06112)|2021|||
 |Generalized Temporal Induction with Temporal Concepts in a Non-axiomatic Reasoning System|[pdf](https://link.springer.com/content/pdf/10.1007/978-3-319-41649-6.pdf?pdf=button)|2016|||
 |A Model of Unified Perception and Cognition|[pdf](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9037540/)|2022||perception|
-|Data Mining by Non-Axiomatic Reasoning|[pdf](http://cadia.ru.is/workshops/aegap2018/papers/AEGAP_2018_Hammer.pdf)|2018||datamining|
+|Data Mining by Non-Axiomatic Reasoning|[pdf](https://web.archive.org/web/20221006040939/http://cadia.ru.is/workshops/aegap2018/papers/AEGAP_2018_Hammer.pdf)|2018||datamining|
 ||||||
 | Natural Language Processing by Reasoning and Learning |||||
 ||||||
